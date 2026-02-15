@@ -6,6 +6,7 @@ import {
   TrendingUp,
   Activity,
   Database,
+  Info,
 } from "lucide-react";
 
 const navItems = [
@@ -13,6 +14,7 @@ const navItems = [
   { to: "/sales", icon: ShoppingCart, label: "Sales Performance" },
   { to: "/customers", icon: Users, label: "Customer Segments" },
   { to: "/trends", icon: TrendingUp, label: "Trends & Forecast" },
+  { to: "/about", icon: Info, label: "About Project" },
 ];
 
 const DashboardLayout = () => {
