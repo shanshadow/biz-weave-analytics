@@ -57,6 +57,19 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        chart: {
+          blue: "hsl(var(--chart-blue))",
+          emerald: "hsl(var(--chart-emerald))",
+          amber: "hsl(var(--chart-amber))",
+          rose: "hsl(var(--chart-rose))",
+          violet: "hsl(var(--chart-violet))",
+          cyan: "hsl(var(--chart-cyan))",
+        },
+        kpi: {
+          up: "hsl(var(--kpi-up))",
+          down: "hsl(var(--kpi-down))",
+          neutral: "hsl(var(--kpi-neutral))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -65,25 +78,32 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        "fade-in": {
+          from: { opacity: "0", transform: "translateY(8px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
+        },
+        "slide-in": {
+          from: { opacity: "0", transform: "translateX(-12px)" },
+          to: { opacity: "1", transform: "translateX(0)" },
+        },
+        "count-up": {
+          from: { opacity: "0", transform: "scale(0.95)" },
+          to: { opacity: "1", transform: "scale(1)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-in": "fade-in 0.5s ease-out forwards",
+        "slide-in": "slide-in 0.4s ease-out forwards",
+        "count-up": "count-up 0.6s ease-out forwards",
       },
     },
   },
