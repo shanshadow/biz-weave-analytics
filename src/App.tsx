@@ -8,6 +8,7 @@ import KpiOverview from "./pages/KpiOverview";
 import SalesPerformance from "./pages/SalesPerformance";
 import CustomerSegments from "./pages/CustomerSegments";
 import TrendsForecasting from "./pages/TrendsForecasting";
+import About from "./pages/About";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
             <Route path="/sales" element={<SalesPerformance />} />
             <Route path="/customers" element={<CustomerSegments />} />
             <Route path="/trends" element={<TrendsForecasting />} />
+            <Route path="/about" element={<About />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
