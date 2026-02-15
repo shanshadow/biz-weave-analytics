@@ -1,73 +1,47 @@
-# Welcome to your Lovable project
+# BizAnalytics - Integrated Business Analytics System
 
-## Project info
+## Overview
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+An Integrated Business Analytics System that applies data mining processes to collect, clean, integrate, and analyze data from multiple data types and sources, presenting results through interactive dashboards.
 
-## How can I edit this code?
+## Project Objectives
 
-There are several ways of editing your application.
+1. Collect and integrate structured, semi-structured, and unstructured data from multiple business sources.
+2. Apply the data mining process (data understanding, data preparation, modeling, evaluation, and deployment).
+3. Perform descriptive, diagnostic, and predictive analytics using appropriate data mining techniques.
+4. Design and develop interactive dashboards for visualizing KPIs, trends, and patterns.
+5. Provide actionable insights that support business decision-making.
 
-**Use Lovable**
+## Dashboards
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- **KPI Monitoring Dashboard** – Real-time KPI cards with trend indicators and regional revenue splits
+- **Sales Performance Dashboard** – Revenue vs. Profit analysis and Market Basket Association Rules
+- **Customer Segmentation Dashboard** – K-Means cluster analysis and customer lifecycle tracking
+- **Trends & Forecasting Dashboard** – ARIMA-based revenue projections and model evaluation metrics
 
-Changes made via Lovable will be committed automatically to this repo.
+## Technologies Used
 
-**Use your preferred IDE**
+- React + TypeScript
+- Vite (build tool)
+- Tailwind CSS (styling)
+- Recharts (data visualization)
+- shadcn/ui (UI components)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Getting Started
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Install dependencies
+npm install
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Data Mining Process
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+1. **Business Understanding** – Define business goals and success criteria
+2. **Data Understanding** – Explore datasets from different sources and formats
+3. **Data Preparation** – Data cleaning, transformation, integration, and feature selection
+4. **Modeling** – Clustering, classification, association rules, and forecasting
+5. **Evaluation** – Assess model performance and business relevance
+6. **Deployment** – Present insights through dashboards and reports
